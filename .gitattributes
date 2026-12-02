@@ -1,0 +1,2 @@
+limpioAngel_completo.csv filter=lfs diff=lfs merge=lfs -text
+limpioAngel_1000000.csv filter=lfs diff=lfs merge=lfs -text
